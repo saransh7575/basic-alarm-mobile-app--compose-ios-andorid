@@ -4,6 +4,16 @@ An AMOLED dark bedside alarm clock built with React 19, TypeScript, Tailwind CSS
 
 ---
 
+## App Preview
+
+| Alarm List | Edit Alarm | Ringing Screen | Bedside Mode |
+| :---: | :---: | :---: | :---: |
+| <img src="./docs/screenshots/alarm-list.jpg" alt="Nightbell alarm list screen" width="200" /> | <img src="./docs/screenshots/alarm-editor.jpg" alt="Nightbell edit alarm bottom sheet" width="200" /> | <img src="./docs/screenshots/ringing.jpg" alt="Nightbell full-screen ringing screen" width="200" /> | <img src="./docs/screenshots/bedside-mode.jpg" alt="Nightbell dimmed bedside nightstand mode" width="200" /> |
+
+*(Rendered preview images of the four primary screens. Regenerate from live simulator/device captures before final App Store / Google Play listing submission.)*
+
+---
+
 ## How It Works (Big Picture)
 
 There is no backend or database. `App.tsx` owns all state (`alarms`, `snoozes`, `prefs`, `ringing`), persists every change straight to `localStorage`, and mirrors the schedule into the OS via Capacitor's `LocalNotifications` plugin when running on a phone.
@@ -192,6 +202,7 @@ Read these before changing scheduler or audio code:
 ```text
 capacitor.config.ts           App ID (com.nightbell.alarm), dark status bar & notification config
 STORE_RELEASE.md              Step-by-step App Store & Google Play submission checklist
+docs/screenshots/             App preview images embedded in this README
 src/
 ├── App.tsx                   Root state, 1s scheduler tick, permission banner, overlay orchestration
 ├── index.css                 Tailwind v4 theme tokens, AMOLED colors, safe-area & motion helpers
