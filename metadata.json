@@ -1,0 +1,6 @@
+{
+  "name": "Nightbell",
+  "description": "An AMOLED dark bedside alarm clock built for iOS and Android with 12-hour AM/PM scheduling, repeating days, custom snooze durations, and gentle fade-in wake-up tones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
