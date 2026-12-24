@@ -2,6 +2,8 @@
 
 An AMOLED dark bedside alarm clock built with React 19, TypeScript, Tailwind CSS v4, and Capacitor 9. The same codebase runs in the browser for quick development and packages into native iOS (App Store) and Android (Google Play) apps via Capacitor.
 
+**Live Preview:** [https://nightbell.ai.studio](https://nightbell.ai.studio)
+
 ---
 
 ## App Preview
